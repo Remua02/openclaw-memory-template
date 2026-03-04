@@ -1,0 +1,17 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs/state (template should not ship real runtime state)
+state/
+.openclaw/
+
+# Private memory
+memory/
+MEMORY.md
+
+# Secrets
+.env
+*.key
+*.pem
